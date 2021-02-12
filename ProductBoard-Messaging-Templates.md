@@ -13,13 +13,13 @@
 
 ```
 
-### Feature Compose Update to Planned
+### Feature Compose Update to Planned Template
 
 ```md
 
 ```
 
-### Feature Compose Update to In Progress
+### Feature Compose Update to In Progress Template
 
 ```md
 
