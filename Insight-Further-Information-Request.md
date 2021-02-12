@@ -36,3 +36,20 @@ datacite-metadata@googlegroups.com
 
 
 ```
+
+Slack Prompt message
+
+```md
+
+Please, if you are sending a suggestion to ProductBoard, frame it as a user story, like this:
+
+`As a <Stakeholder>, I would like to <Action>, so that <Reason>`
+
+and maybe answer the following questions:
+
+* What is the problem that your suggestion would solve?
+* Who is impacted by the lack of a solution?
+* How is this problem currently solved?
+
+
+```
